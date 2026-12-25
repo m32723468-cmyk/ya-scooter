@@ -217,7 +217,7 @@ dialog.photo{background:var(--black)}
 .cursor.on{opacity:1}
 @media(hover:none){.cursor{display:none}}
 
-@media(max-width:1000px){
+@media(max-width:1150px){
   .burger{display:grid;z-index:2}
   .nav .mark{z-index:2}
   .nav nav{position:fixed;inset:0;height:100vh;height:100dvh;background:var(--black);color:var(--off);flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:var(--nav) var(--gut) 32px;visibility:hidden;clip-path:polygon(0 0,100% 0,100% 0,0 0);transition:clip-path .5s var(--ease),visibility .5s}
@@ -261,6 +261,18 @@ dialog.photo{background:var(--black)}
   .d{grid-template-columns:minmax(0,1fr)}
   .d-pic{min-height:0;grid-template-rows:auto 200px}
   .d-pic>img:first-child{height:340px;min-height:0}.d-pic>img:last-child{height:200px}
+}
+/* Tablets held upright: stack the hero like on a phone */
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+  .hero-in{padding-top:calc(var(--nav) + 2vh);padding-bottom:4vh;gap:0;justify-content:flex-start}
+  .hero h1{font-size:min(15.4vw,15vh)}
+  .ride{position:relative;order:2;right:auto;bottom:auto;width:100%;height:auto;flex:1 1 380px;min-height:38vh;margin-top:-1vw;z-index:1}
+  .ride img{object-position:50% 100%}
+  .hero-copy{order:3;margin-top:2vh;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .hero-copy p{font-size:20px}
+}
+@media(max-width:400px){
+  .mark{gap:10px}.mark svg:first-child{height:29px}.mark svg:last-child{height:10.5px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

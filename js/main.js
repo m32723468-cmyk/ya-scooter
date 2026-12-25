@@ -68,7 +68,7 @@
   addEventListener('keydown', e => {
     if (e.key === 'Escape' && nav.classList.contains('open')) { menu(false); burger.focus(); }
   });
-  matchMedia('(min-width:1001px)').addEventListener('change', e => e.matches && menu(false));
+  matchMedia('(min-width:1151px)').addEventListener('change', e => e.matches && menu(false));
 
   let last = scrollY, ticking = false;
   const onScroll = () => {
