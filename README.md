@@ -22,6 +22,10 @@ Modèles, chiffres, numéro WhatsApp, email et adresse sont dans `site/js/data.j
 
 Envoyer le contenu du dossier `site/` dans `public_html` chez l'hébergeur. Sur Vercel, choisir `site` comme Root Directory.
 
+## GitHub Pages
+
+La branche `gh-pages` contient uniquement le site. Dans Settings > Pages, choisir la branche `gh-pages` et le dossier `/ (root)`.
+
 ## Instagram
 
 Publier les fichiers `_GRID` dans cet ordre : 03, 02, 01.
