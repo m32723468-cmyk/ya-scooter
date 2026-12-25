@@ -1,0 +1,8 @@
+Ordre de publication Instagram
+
+1. YA_POST_03_GRID.png
+2. YA_POST_02_GRID.png
+3. YA_POST_01_GRID.png
+
+Publier au format 4:5. La derniere image publiee apparait a gauche du profil.
+Ensuite, ajouter les nouvelles publications trois par trois.
